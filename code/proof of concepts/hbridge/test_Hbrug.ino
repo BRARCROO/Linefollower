@@ -1,11 +1,11 @@
 // Definieer de pinnen voor de DRV8833
-const int motorA_in1 = 16; // IN1
-const int motorA_in2 = 17; // IN2
+const int motorA_in1 = 22; // IN1
+const int motorA_in2 = 21; // IN2
 const int motorB_in1 = 18; // IN3
-const int motorB_in2 = 19; // IN4
-const int motorA_pwm = 5;  // PWM voor motor A
-const int motorB_pwm = 6;  // PWM voor motor B
-const int standbyPin = 4; // Standby pin van de DRV8833
+const int motorB_in2 = 17; // IN4
+const int motorA_pwm = 23;  // PWM voor motor A
+const int motorB_pwm = 19;  // PWM voor motor B
+const int standbyPin = 16; // Standby pin van de DRV8833
 
 void setup() {
   // Stel de pinnen in als output
