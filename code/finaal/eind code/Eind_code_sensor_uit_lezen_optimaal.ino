@@ -21,13 +21,13 @@ float position, iTerm, lastErr;
 unsigned long previous, calculationTime, drivePrevious, driveHelp;
 
 // Motorpinnen
-const int MotorLeftIn1  = 16;
-const int MotorLeftIn2  = 17;
+const int MotorLeftIn1  = 22;
+const int MotorLeftIn2  = 21;
 const int MotorRightIn1 = 18;
-const int MotorRightIn2 = 19;
-const int MotorLeftPwm  = 5;
-const int MotorRightPwm = 21;
-const int standbyPin    = 4;
+const int MotorRightIn2 = 17;
+const int MotorLeftPwm  = 23;
+const int MotorRightPwm = 19;
+const int standbyPin    = 16;
 
 // Pin's
 const int startButton = 23;
