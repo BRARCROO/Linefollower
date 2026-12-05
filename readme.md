@@ -20,7 +20,8 @@ wireless communication: WiFi en/of Bluetooth (via ESP32)
 
 distance sensor - motors: 100 mm
 
-weight: 
+weight: 232g
+
 
 speed: 0.3298850574712644 m/s (zelftest)
 
