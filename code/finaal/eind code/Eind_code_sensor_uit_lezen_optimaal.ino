@@ -30,9 +30,12 @@ const int MotorRightPwm = 19;
 const int standbyPin    = 16;
 
 // Pin's
-const int startButton = 23;
-const int stopButton  = 22;
+const int buttonPin = 15;
 const int sensor[SENSOR_COUNT] = {39, 36, 34, 35, 32, 33};
+bool buttonLastReading = HIGH;
+bool buttonState = HIGH;
+unsigned long buttonDebounceTime = 0;
+const unsigned long buttonDebounceDelay = 50;
 
 // Param die in EEPROM staan
 struct param_t {
@@ -263,7 +266,7 @@ void onUnknownCommand(char *command) {
 
 // --------- setup ---------
 void setup() {
-  SerialBT.begin("BrancoDD Auto");
+  SerialBT.begin("LineViking");
 
   sCmd.addCommand("set",       onSet);
   sCmd.addCommand("start",     onStart);
@@ -284,6 +287,7 @@ void setup() {
   pinMode(MotorLeftPwm, OUTPUT);
   pinMode(MotorRightPwm, OUTPUT);
   pinMode(standbyPin, OUTPUT);
+  pinMode(buttonPin, INPUT_PULLUP);
   analogWrite(MotorLeftPwm, 0);
   analogWrite(MotorRightPwm, 0);
   digitalWrite(standbyPin, HIGH);
@@ -295,6 +299,20 @@ void setup() {
 // --------- loop ---------
 void loop() {
   sCmd.readSerial();
+
+  bool buttonReading = digitalRead(buttonPin);
+  if (buttonReading != buttonLastReading) {
+    buttonDebounceTime = millis();
+    buttonLastReading = buttonReading;
+  }
+  if (millis() - buttonDebounceTime >= buttonDebounceDelay &&
+      buttonReading != buttonState) {
+    buttonState = buttonReading;
+    if (buttonState == LOW) {
+      if (run) onStop();
+      else onStart();
+    }
+  }
 
   unsigned long current = micros();
   if (current - previous < params.cycleTime) return;
