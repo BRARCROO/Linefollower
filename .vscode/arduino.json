@@ -1,3 +1,6 @@
 {
-    "port": "COM13"
+    "port": "COM13",
+    "configuration": "FlashFreq=80,UploadSpeed=921600,DebugLevel=none,EraseFlash=none",
+    "board": "esp32:esp32:esp32doit-devkit-v1",
+    "sketch": "code\\finaal\\eind code\\Eind_code_sensor_uit_lezen_optimaal.ino"
 }

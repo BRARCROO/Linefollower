@@ -1,8 +1,8 @@
 // QTR-6A TESTPROGRAMMA – Arduino Leonardo
 // Leest 6 analoge sensoren en print ze in één regel
 
-int qtrPins[6] = {A0, A1, A2, A3, A4, A5};
-
+int qtrPins[6] = {D39, D36, D34, D35, D32, D33};
+int ledon pin = 13; // LED pin voor indicatie
 void setup() {
   Serial.begin(115200);
   Serial.println("QTR-6A test gestart...");
