@@ -32,6 +32,7 @@ const int standbyPin    = 16;
 // Pin's
 const int buttonPin = 15;
 const int sensor[SENSOR_COUNT] = {39, 36, 34, 35, 32, 33};
+const int sensorLedOnPin = 13;
 bool buttonLastReading = HIGH;
 bool buttonState = HIGH;
 unsigned long buttonDebounceTime = 0;
@@ -279,6 +280,8 @@ void setup() {
   loadParams();
 
   pinMode(LED_BUILTIN, OUTPUT);
+  pinMode(sensorLedOnPin, OUTPUT);
+  digitalWrite(sensorLedOnPin, HIGH);
   analogReadResolution(12);
   pinMode(MotorLeftIn1, OUTPUT);
   pinMode(MotorLeftIn2, OUTPUT);
