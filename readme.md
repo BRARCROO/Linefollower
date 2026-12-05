@@ -10,17 +10,17 @@ motors: 2x Aslong JGA12-N20-30 DC-transmissiemotor 6V 500RPM
 
 h-bridge: TB6612FNG
 
-sensors:
+sensors: QTR-8A Reflectance Sensor Array (Pololu 960), opgesplitst in een 6-sensorsegment en een 2-sensorsegment (6 gebruikt)
 
 batteries: 2x LG 18650 Lithium 3500mAh 10A met 2S BMS
 
-> **Let op:** Een 2S-batterij levert 7,4 V nominaal en maximaal 8,4 V wanneer hij volledig opgeladen is. Sluit de 6V-motoren daarom niet rechtstreeks op de batterij aan; gebruik een geschikte spanningsregelaar. De 5V-converter uit de BOM kan de motorsnelheid verlagen.
+
 
 wireless communication: WiFi en/of Bluetooth (via ESP32)
 
-distance sensor - motors:
+distance sensor - motors: 100 mm
 
-weight:
+weight: 
 
-speed:
+speed: 0.3298850574712644 m/s (zelftest)
 
