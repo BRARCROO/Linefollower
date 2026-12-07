@@ -23,5 +23,5 @@ distance sensor - motors: 100 mm
 weight: 232g
 
 
-speed: 0.3298850574712644 m/s (zelftest)
+speed: 0,4756906077348066 m/s (zelftest)
 
