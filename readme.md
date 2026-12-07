@@ -1,6 +1,6 @@
 # LineFollower
 
-![A description of my image](images/empty.png)
+![Line follower op het parcours](images/6bfd2877-3d77-440e-bbaa-15185f8f5650.jpeg)
 
 ## specifications
 
