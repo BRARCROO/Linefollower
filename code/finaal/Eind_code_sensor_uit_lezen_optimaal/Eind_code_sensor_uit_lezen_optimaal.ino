@@ -30,7 +30,7 @@ const int MotorRightPwm = 19;
 const int standbyPin    = 16;
 
 // Pin's
-const int buttonPin = 15;
+const int buttonPin = 4;
 const int sensor[SENSOR_COUNT] = {39, 36, 34, 35, 32, 33};
 const int sensorLedOnPin = 13;
 bool buttonLastReading = HIGH;

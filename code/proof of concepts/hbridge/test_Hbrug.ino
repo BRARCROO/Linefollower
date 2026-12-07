@@ -11,7 +11,7 @@ const int pwmFrequency = 5000;
 const int pwmResolution = 8;
 const int pwmChannelA = 0;
 const int pwmChannelB = 1;
-const int buttonPin = 15;
+const int buttonPin = 4;
 
 enum CycleState {
   START_FIRST,

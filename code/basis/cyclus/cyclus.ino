@@ -6,7 +6,7 @@
 #include "EEPROMAnything.h"
 
 const uint8_t ledPin = 13;
-const uint8_t buttonPin = 15;
+const uint8_t buttonPin = 4;
 const uint32_t EEPROM_MAGIC = 0x43594331UL;
 
 BluetoothSerial SerialBT;

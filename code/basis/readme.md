@@ -21,7 +21,7 @@ en sluit commando's af met een carriage return (`CR`).
 - `set cycle <microseconden>` stelt de cyclustijd in en slaat die op in EEPROM.
 - `debug on` en `debug off` schakelen periodieke statusinformatie in of uit.
 - `start` en `stop` bedienen de cyclus via Bluetooth.
-- Een drukknop tussen GPIO 15 en GND bedient start/stop via een interrupt.
+- Een drukknop tussen GPIO 4 en GND bedient start/stop via een interrupt.
 
 EEPROM wordt in `setup()` geïnitialiseerd en wijzigingen worden met
 `EEPROM.commit()` bewaard.
